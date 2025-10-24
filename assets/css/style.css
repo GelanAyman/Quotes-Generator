@@ -1,0 +1,16 @@
+body {
+    font-family: 'Times New Roman';
+}
+h1 {
+    font-family: impact;
+    font-size: 100px;
+}
+
+#generateQuoteBtn {
+    background-color: #842A3B;
+    color: white;
+    font-size: 16px
+}
+#generateQuoteBtn:hover {
+    background-color: #A3485A;
+}
